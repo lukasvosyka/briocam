@@ -1,0 +1,39 @@
+[package]
+name = "briocam"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91"
+description = "Logitech BRIO webcam controls for Linux: HDR, field of view, zoom, exposure, profiles and live preview"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/lukasvosyka/briocam"
+readme = "README.md"
+keywords = ["webcam", "logitech", "brio", "v4l2", "uvc"]
+categories = ["multimedia::video", "hardware-support"]
+
+[dependencies]
+# OpenGL (glow) instead of the default wgpu backend: fewer runtime libraries
+# to worry about inside an AppImage, and it runs on any GL 2+ driver.
+eframe = { version = "0.33.3", default-features = false, features = [
+    "glow",
+    "default_fonts",
+    "wayland",
+    "x11",
+] }
+libc = "0.2.192"
+png = "0.18.1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+zune-core = "0.5"
+zune-jpeg = "0.5.17"
+# Same winit eframe uses; listed to keep its default features (Wayland and
+# X11 libraries loaded at runtime, client-side window decorations).
+winit = "0.30"
+
+[profile.release]
+lto = "thin"
+strip = true
+codegen-units = 4
+
+# The JPEG decoder is far too slow for a live preview without optimisation.
+[profile.dev.package."*"]
+opt-level = 2

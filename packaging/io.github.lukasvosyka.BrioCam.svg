@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3a55"/>
+      <stop offset="1" stop-color="#151c2b"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3f4a"/>
+      <stop offset="1" stop-color="#1d2027"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#7fb4ff"/>
+      <stop offset="0.45" stop-color="#2a5fc4"/>
+      <stop offset="1" stop-color="#0b1730"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <!-- camera bar -->
+  <rect x="30" y="86" width="196" height="84" rx="42" fill="url(#body)" stroke="#5a6170" stroke-width="3"/>
+  <!-- lens -->
+  <circle cx="128" cy="128" r="33" fill="#0d0f14" stroke="#6b7385" stroke-width="4"/>
+  <circle cx="128" cy="128" r="23" fill="url(#glass)"/>
+  <circle cx="120" cy="119" r="6" fill="#ffffff" opacity="0.75"/>
+  <!-- status light and IR sensors -->
+  <circle cx="70" cy="128" r="6" fill="#4cb86b"/>
+  <circle cx="178" cy="128" r="5" fill="#2a2e36" stroke="#444a57" stroke-width="2"/>
+  <circle cx="196" cy="128" r="5" fill="#2a2e36" stroke="#444a57" stroke-width="2"/>
+  <!-- stand -->
+  <path d="M104 170 h48 l10 26 h-68 z" fill="#262a33"/>
+</svg>

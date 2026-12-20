@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=BrioCam
+GenericName=Webcam Settings
+Comment=Controls for the Logitech BRIO webcam: HDR, field of view, zoom, exposure and profiles
+Exec=briocam
+Icon=io.github.lukasvosyka.BrioCam
+Terminal=false
+Categories=AudioVideo;Video;
+Keywords=webcam;camera;logitech;brio;uvc;v4l2;hdr;zoom;
+StartupWMClass=io.github.lukasvosyka.BrioCam

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.lukasvosyka.BrioCam</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>BrioCam</name>
+  <summary>Controls for the Logitech BRIO webcam</summary>
+  <description>
+    <p>
+      BrioCam gives the Logitech BRIO on Linux the settings Logitech's own software offers on
+      Windows: HDR, the 90°, 78° and 65° field of view, zoom, pan and tilt, exposure, ISO,
+      low-light compensation, white balance, focus, anti-flicker and the built-in microphone.
+    </p>
+    <p>
+      Settings are kept in profiles. A small background daemon re-applies the profile when the
+      camera is plugged in, and can switch to a different profile while a chosen app, such as a
+      video-call client, has the camera open. A live preview up to 4K and snapshots are included.
+    </p>
+  </description>
+  <developer id="io.github.lukasvosyka">
+    <name>lukasvosyka</name>
+  </developer>
+  <launchable type="desktop-id">io.github.lukasvosyka.BrioCam.desktop</launchable>
+  <url type="homepage">https://github.com/lukasvosyka/briocam</url>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Video</category>
+  </categories>
+  <provides>
+    <binary>briocam</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-20"/>
+  </releases>
+</component>
