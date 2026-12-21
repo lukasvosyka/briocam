@@ -38,7 +38,7 @@ BrioCam to your applications menu on first start.
 If you can't install `libfuse2`, use `BrioCam-<version>-x86_64-static.AppImage` instead. It needs
 no FUSE library, but does not start on systems with AppImageLauncher 2.x installed.
 
-### NixOS 25.11
+### NixOS 26.11
 
 Add the flake and enable the module. This installs BrioCam and runs the daemon as a systemd
 user service in every graphical session:
@@ -60,6 +60,9 @@ user service in every graphical session:
 ```
 
 To try it without installing: `nix run github:lukasvosyka/briocam`.
+
+The flake pins `nixos-26.11`. The package needs nixpkgs 26.11 or newer, so only set
+`inputs.briocam.inputs.nixpkgs.follows = "nixpkgs";` if your own nixpkgs is 26.11 or later.
 
 The AppImage also runs on NixOS through `appimage-run`, or directly with
 `programs.appimage = { enable = true; binfmt = true; };`.
